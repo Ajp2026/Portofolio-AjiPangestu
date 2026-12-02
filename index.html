@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portofolio resmi Aji Pangestu — Assistant Chief of Store dengan pengalaman lebih dari 5 tahun di bidang operasional ritel, manajemen tim, kontrol stok, dan pencapaian KPI."
+  />
+  <title>Aji Pangestu — Retail Operations &amp; Store Leadership Portfolio</title>
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#4f46e5',
+              600: '#4338ca',
+              700: '#3730a3',
+              900: '#1e1b4b',
+            },
+            accent: {
+              500: '#0d9488',
+              600: '#0f766e',
+            },
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(15, 23, 42, 0.08)',
+            card: '0 4px 20px -2px rgba(15, 23, 42, 0.05)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Subtle grid background for modern editorial feel */
+    .bg-grid-pattern {
+      background-size: 32px 32px;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    }
+
+    /* Smooth reveal animation */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Clean layout when printed / saved as PDF */
+    @media print {
+      header,
+      footer,
+      #toast-banner,
+      .no-print {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      section {
+        padding-top: 1.25rem !important;
+        padding-bottom: 1.25rem !important;
+      }
+
+      article,
+      .skill-card {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-600 selection:text-white">
+  <!-- Toast Notification (replaces alert()) -->
+  <div
+    id="toast-banner"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 hidden items-center gap-3 rounded-2xl bg-slate-900 px-4 py-3 text-sm font-medium text-white shadow-xl transition-all duration-300"
+  >
+    <span class="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-400">
+      <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+      </svg>
+    </span>
+    <span id="toast-message">Tersalin ke papan klip!</span>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <!-- Brand Identity -->
+      <a href="#profil" class="flex items-center gap-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-brand-600 to-accent-600 font-display text-sm font-extrabold text-white shadow-sm">
+          AP
+        </div>
+        <div class="leading-tight">
+          <span class="block font-display text-base font-bold text-slate-900">Aji Pangestu</span>
+          <span class="block text-xs font-medium text-slate-500">Retail &amp; Store Operations</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Navigasi Utama" class="hidden items-center gap-1 md:flex">
+        <a href="#profil" class="rounded-xl px-3.5 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">
+          Profil
+        </a>
+        <a href="#pengalaman" class="rounded-xl px-3.5 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">
+          Pengalaman
+        </a>
+        <a href="#pencapaian" class="rounded-xl px-3.5 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">
+          Pencapaian
+        </a>
+        <a href="#keahlian" class="rounded-xl px-3.5 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">
+          Keahlian
+        </a>
+        <a href="#kontak" class="ml-2 rounded-xl bg-brand-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700">
+          Hubungi Saya
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Buka menu navigasi"
+        class="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:bg-slate-50 md:hidden"
+      >
+        <svg id="menu-icon-open" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="menu-icon-close" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 py-4 md:hidden">
+      <div class="flex flex-col space-y-1.5">
+        <a href="#profil" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100">
+          Profil
+        </a>
+        <a href="#pengalaman" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100">
+          Pengalaman Kerja
+        </a>
+        <a href="#pencapaian" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100">
+          Pencapaian &amp; Pendidikan
+        </a>
+        <a href="#keahlian" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100">
+          Keahlian &amp; Kompetensi
+        </a>
+        <a href="#kontak" class="mobile-nav-link mt-2 rounded-xl bg-brand-600 px-4 py-3 text-center text-sm font-semibold text-white hover:bg-brand-700">
+          Hubungi Saya
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & Profile Section -->
+    <section id="profil" class="bg-grid-pattern relative overflow-hidden border-b border-slate-200/70 bg-white py-12 sm:py-16 lg:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          <!-- Left Column: Summary & CTAs -->
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-3.5 py-1.5 text-xs font-semibold text-brand-700">
+              <span class="h-2 w-2 rounded-full bg-accent-500"></span>
+              Assistant Chief of Store &bull; 5+ Tahun Pengalaman Ritel
+            </div>
+
+            <h1 class="mt-5 font-display text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+              Aji Pangestu
+            </h1>
+
+            <p class="mt-2 text-lg font-semibold text-brand-700 sm:text-xl">
+              Retail Staff | Pramuniaga | Assistant Chief Of Store | Store Leader
+            </p>
+
+            <p class="mt-5 text-base leading-relaxed text-slate-600 sm:text-[17px]">
+              Berpengalaman di bidang retail dengan rekam jejak kerja selama lebih dari 5 tahun, dengan jabatan terakhir sebagai Assistant Chief of Store. Terbiasa mengelola operasional harian toko, memimpin tim, memonitor penjualan &amp; KPI, mengendalikan stok, serta menjaga kepatuhan administrasi dan SOP secara terukur.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="no-print mt-7 flex flex-wrap items-center gap-3">
+              <a
+                href="#kontak"
+                class="inline-flex items-center justify-center gap-2 rounded-2xl bg-brand-600 px-6 py-3.5 text-sm font-semibold text-white shadow-md shadow-brand-600/20 transition hover:bg-brand-700"
+              >
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                Kontak &amp; Wawancara
+              </a>
+
+              <button
+                type="button"
+                onclick="copyContactInfo('Ajp.pangestu2026@gmail.com', 'Email disalin: Ajp.pangestu2026@gmail.com')"
+                class="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-300 bg-white px-5 py-3.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-slate-400 hover:bg-slate-50"
+              >
+                <svg class="h-4 w-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Salin Email
+              </button>
+
+              <button
+                type="button"
+                onclick="window.print()"
+                class="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-300 bg-white px-5 py-3.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-slate-400 hover:bg-slate-50"
+              >
+                <svg class="h-4 w-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                </svg>
+                Cetak / PDF
+              </button>
+
+              <a
+                href="#pengalaman"
+                class="inline-flex items-center justify-center gap-1.5 rounded-2xl px-4 py-3.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-100 hover:text-slate-900"
+              >
+                Lihat Riwayat Karier
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+
+            <!-- Quick Meta Info Pills -->
+            <div class="mt-8 grid grid-cols-1 gap-3 border-t border-slate-200/80 pt-6 sm:grid-cols-3">
+              <div class="rounded-2xl border border-slate-200/70 bg-slate-50/80 p-3.5">
+                <span class="block text-xs font-medium uppercase tracking-wider text-slate-400">Lokasi</span>
+                <span class="mt-0.5 block text-sm font-semibold text-slate-800">Bogor, Jawa Barat</span>
+              </div>
+              <div class="rounded-2xl border border-slate-200/70 bg-slate-50/80 p-3.5">
+                <span class="block text-xs font-medium uppercase tracking-wider text-slate-400">Telepon / WA</span>
+                <span class="mt-0.5 block text-sm font-semibold text-slate-800">0851-7832-7476</span>
+              </div>
+              <div class="rounded-2xl border border-slate-200/70 bg-slate-50/80 p-3.5">
+                <span class="block text-xs font-medium uppercase tracking-wider text-slate-400">Penghargaan</span>
+                <span class="mt-0.5 block text-sm font-semibold text-accent-600">2x MVP Alfamidi (2023 &amp; 2024)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Portrait & Key Highlights Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl border border-slate-200/90 bg-white p-6 shadow-soft sm:p-8">
+              <div class="flex flex-col items-center text-center">
+                <div class="relative">
+                  <div class="h-36 w-36 overflow-hidden rounded-full border-4 border-brand-50 bg-slate-100 shadow-md sm:h-40 sm:w-40">
+                    <!-- Ganti src dengan path foto asli Anda, misal: "foto-aji.jpg" -->
+                    <img
+                      src="https://placehold.co/400x400/e2e8f0/1e293b?text=Aji+Pangestu"
+                      alt="Foto profil Aji Pangestu"
+                      class="h-full w-full object-cover object-top"
+                      onerror="this.style.display='none'; const fb = document.getElementById('avatar-fallback'); fb.classList.remove('hidden'); fb.classList.add('flex');"
+                    />
+                    <div
+                      id="avatar-fallback"
+                      class="hidden h-full w-full items-center justify-center bg-gradient-to-br from-brand-600 to-brand-900 font-display text-3xl font-extrabold text-white"
+                    >
+                      AP
+                    </div>
+                  </div>
+                  <span
+                    title="Terverifikasi MVP 2023 & 2024"
+                    class="absolute -bottom-1 -right-1 flex h-10 w-10 items-center justify-center rounded-full border-2 border-white bg-accent-600 text-white shadow-sm"
+                  >
+                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                    </svg>
+                  </span>
+                </div>
+
+                <h2 class="mt-4 font-display text-xl font-bold text-slate-900">Aji Pangestu</h2>
+                <p class="text-sm font-medium text-slate-500">Assistant Chief of Store (ACOS)</p>
+              </div>
+
+              <!-- Key Metrics List -->
+              <div class="mt-6 space-y-3 border-t border-slate-100 pt-5 text-sm">
+                <div class="flex items-start gap-3 rounded-2xl bg-slate-50 p-3.5">
+                  <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-brand-100 font-bold text-brand-700">1</span>
+                  <div>
+                    <p class="font-semibold text-slate-800">Kepemimpinan &amp; Target KPI</p>
+                    <p class="text-xs leading-relaxed text-slate-600">
+                      Mengatur jadwal shift, pembagian tugas tim, briefing harian, serta monitoring penjualan &amp; KPI toko.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3 rounded-2xl bg-slate-50 p-3.5">
+                  <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-accent-500/15 font-bold text-accent-600">2</span>
+                  <div>
+                    <p class="font-semibold text-slate-800">Stok, Receiving &amp; Shrinkage</p>
+                    <p class="text-xs leading-relaxed text-slate-600">
+                      Kontrol persediaan, stock opname, FIFO/FEFO, planogram, serta evaluasi selisih persediaan (shrinkage).
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3 rounded-2xl bg-slate-50 p-3.5">
+                  <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-amber-100 font-bold text-amber-700">3</span>
+                  <div>
+                    <p class="font-semibold text-slate-800">Administrasi &amp; Standar SOP</p>
+                    <p class="text-xs leading-relaxed text-slate-600">
+                      Pengawasan transaksi kasir, administrasi operasional, dan kualitas pelayanan pelanggan.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="pengalaman" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal-item max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Pengalaman Kerja</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+            Perjalanan Karier &amp; Tanggung Jawab Operasional
+          </h2>
+          <p class="mt-3 text-slate-600">
+            Jalur karier bertahap dari lini depan pelayanan dan merchandising hingga memimpin operasional toko secara menyeluruh.
+          </p>
+        </div>
+
+        <div class="mt-10 space-y-8">
+          <!-- Alfamidi Card -->
+          <article class="reveal-item rounded-3xl border border-slate-200/90 bg-white p-6 shadow-card sm:p-8">
+            <div class="flex flex-col justify-between gap-4 border-b border-slate-100 pb-6 sm:flex-row sm:items-center">
+              <div>
+                <div class="inline-flex items-center gap-2 rounded-lg bg-brand-50 px-2.5 py-1 text-xs font-bold text-brand-700">
+                  Industri Retail / Supermarket
+                </div>
+                <h3 class="mt-2 font-display text-xl font-bold text-slate-900 sm:text-2xl">
+                  PT Midi Utama Indonesia Tbk (Alfamidi)
+                </h3>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold text-slate-700">
+                April 2021 &ndash; November 2026
+              </div>
+            </div>
+
+            <!-- Role Progression Inside Alfamidi -->
+            <div class="mt-6 grid gap-6 lg:grid-cols-3">
+              <!-- Role 1: ACOS -->
+              <div class="flex flex-col rounded-2xl border border-brand-200/80 bg-brand-50/35 p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-full bg-brand-600 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-white">
+                    Terakhir
+                  </span>
+                  <span class="text-xs font-semibold text-brand-700">2023 &ndash; Nov 2026</span>
+                </div>
+                <h4 class="mt-3 font-display text-lg font-bold text-slate-900">
+                  Assistant Chief of Store (ACOS)
+                </h4>
+                <ul class="mt-3.5 space-y-2.5 text-sm leading-relaxed text-slate-700">
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                    <span>Mengatur jadwal kerja dan pembagian tugas karyawan sesuai kebutuhan operasional toko.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                    <span>Mengoordinasikan dan mengawasi aktivitas operasional harian serta produktivitas tim.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                    <span>Melakukan monitoring pencapaian target penjualan dan KPI toko.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                    <span>Mengontrol persediaan barang, proses receiving, dan pelaksanaan stock opname.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                    <span>Mengawasi transaksi kasir, administrasi, serta kesesuaian prosedur operasional.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                    <span>Memastikan penerapan SOP, standar pelayanan, merchandising, dan planogram.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                    <span>Melakukan pengendalian shrinkage serta evaluasi selisih persediaan.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                    <span>Melaksanakan briefing dan evaluasi kinerja tim untuk mendukung pencapaian target perusahaan.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Role 2: Merchandiser -->
+              <div class="flex flex-col rounded-2xl border border-slate-200/80 bg-slate-50/70 p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-full bg-slate-200 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-slate-700">
+                    Display &amp; Stok
+                  </span>
+                  <span class="text-xs font-semibold text-slate-600">2022 &ndash; 2023</span>
+                </div>
+                <h4 class="mt-3 font-display text-lg font-bold text-slate-900">
+                  Merchandiser
+                </h4>
+                <ul class="mt-3.5 space-y-2.5 text-sm leading-relaxed text-slate-700">
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-600"></span>
+                    <span>Bertanggung jawab terhadap penataan dan display produk sesuai planogram.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-600"></span>
+                    <span>Memastikan ketersediaan barang dan akurasi stok di area penjualan.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-600"></span>
+                    <span>Melakukan pengecekan tanggal kedaluwarsa menggunakan metode FIFO/FEFO.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-600"></span>
+                    <span>Menjaga kebersihan, kerapian, dan standar display produk.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Role 3: Crew -->
+              <div class="flex flex-col rounded-2xl border border-slate-200/80 bg-slate-50/70 p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-full bg-slate-200 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-slate-700">
+                    Operasional Awal
+                  </span>
+                  <span class="text-xs font-semibold text-slate-600">Apr 2021 &ndash; 2022</span>
+                </div>
+                <h4 class="mt-3 font-display text-lg font-bold text-slate-900">
+                  Crew
+                </h4>
+                <ul class="mt-3.5 space-y-2.5 text-sm leading-relaxed text-slate-700">
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-500"></span>
+                    <span>Memberikan pelayanan terbaik kepada pelanggan.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-500"></span>
+                    <span>Melaksanakan transaksi penjualan dan operasional kasir.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-500"></span>
+                    <span>Melakukan pengisian dan penataan barang di area penjualan.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-500"></span>
+                    <span>Menjaga kebersihan dan kenyamanan lingkungan toko.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Grand Garden Restaurant Card -->
+          <article class="reveal-item rounded-3xl border border-slate-200/90 bg-white p-6 shadow-card sm:p-8">
+            <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-start">
+              <div>
+                <span class="inline-flex items-center rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-600">
+                  PT Jitu Boga Rasa &bull; Restaurant Grand Garden &ndash; Kebun Raya Bogor
+                </span>
+                <h3 class="mt-2 font-display text-xl font-bold text-slate-900">
+                  Cook Helper
+                </h3>
+              </div>
+              <span class="shrink-0 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold text-slate-700">
+                Desember 2017 &ndash; September 2020
+              </span>
+            </div>
+
+            <ul class="mt-5 grid gap-3 text-sm leading-relaxed text-slate-700 sm:grid-cols-3">
+              <li class="flex items-start gap-2.5 rounded-2xl bg-slate-50 p-4">
+                <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accent-600"></span>
+                <span>Membantu proses persiapan bahan makanan (food preparation) sesuai kebutuhan operasional dapur.</span>
+              </li>
+              <li class="flex items-start gap-2.5 rounded-2xl bg-slate-50 p-4">
+                <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accent-600"></span>
+                <span>Mendukung proses pengolahan dan penyajian makanan sesuai standar restoran.</span>
+              </li>
+              <li class="flex items-start gap-2.5 rounded-2xl bg-slate-50 p-4">
+                <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accent-600"></span>
+                <span>Memastikan kebersihan, kerapian, dan sanitasi area dapur sesuai prosedur kerja.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Education Section -->
+    <section id="pencapaian" class="border-y border-slate-200/80 bg-white py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <!-- Left: Achievements (7 cols) -->
+          <div class="reveal-item lg:col-span-7">
+            <span class="text-xs font-bold uppercase tracking-widest text-accent-600">Pencapaian &amp; Penghargaan</span>
+            <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+              Midi Valuable Performer (MVP)
+            </h2>
+            <p class="mt-2 text-sm text-slate-600">
+              Penghargaan tingkat cabang dari <strong class="font-semibold text-slate-800">PT Midi Utama Indonesia Tbk</strong> atas konsistensi kinerja dan kontribusi kerja dua tahun berturut-turut.
+            </p>
+
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-3xl border border-amber-200/80 bg-gradient-to-br from-amber-50/70 to-white p-6 shadow-card">
+                <div class="flex items-center justify-between">
+                  <span class="rounded-xl bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800">
+                    2023 &bull; Sertifikat
+                  </span>
+                  <svg class="h-6 w-6 text-amber-500" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                  </svg>
+                </div>
+                <h3 class="mt-4 font-display text-lg font-bold text-slate-900">
+                  MVP Merchandiser Reguler
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                  Terpilih sebagai salah satu karyawan dalam program penghargaan MVP tingkat cabang berdasarkan evaluasi performa dan kontribusi kerja.
+                </p>
+              </div>
+
+              <div class="rounded-3xl border border-teal-200/80 bg-gradient-to-br from-teal-50/70 to-white p-6 shadow-card">
+                <div class="flex items-center justify-between">
+                  <span class="rounded-xl bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">
+                    2024 &bull; Sertifikat
+                  </span>
+                  <svg class="h-6 w-6 text-teal-600" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                  </svg>
+                </div>
+                <h3 class="mt-4 font-display text-lg font-bold text-slate-900">
+                  MVP Merchandiser Fresh
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                  Kembali meraih penghargaan MVP pada tahun berikutnya dalam kategori Merchandiser Fresh sebagai bentuk konsistensi kinerja dan pencapaian standar performa perusahaan.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Education (5 cols) -->
+          <div class="reveal-item lg:col-span-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Pendidikan</span>
+            <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+              Latar Belakang Pendidikan
+            </h2>
+            <p class="mt-2 text-sm text-slate-600">
+              Fondasi administrasi perkantoran yang mendukung ketertiban pelaporan, arsip, dan operasional harian.
+            </p>
+
+            <div class="mt-6 rounded-3xl border border-slate-200 bg-slate-50/80 p-6 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-xl bg-brand-100 px-3 py-1 text-xs font-bold text-brand-700">
+                  2014 &ndash; 2017
+                </span>
+                <span class="text-xs font-medium text-slate-500">Kota Bogor</span>
+              </div>
+              <h3 class="mt-4 font-display text-xl font-bold text-slate-900">
+                SMK Pembangunan Kota Bogor
+              </h3>
+              <p class="mt-1 text-sm font-semibold text-brand-700">
+                Jurusan Administrasi Perkantoran
+              </p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                Membekali pemahaman dasar administrasi, ketelitian pencatatan dokumen, koordinasi kerja, dan pengelolaan data operasional.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Competencies Section -->
+    <section id="keahlian" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal-item flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Keahlian &amp; Kompetensi</span>
+            <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+              Kompetensi Utama di Lapangan
+            </h2>
+          </div>
+
+          <!-- Interactive Category Filter -->
+          <div class="no-print flex flex-wrap gap-2" role="group" aria-label="Filter kategori keahlian">
+            <button
+              type="button"
+              data-filter="all"
+              class="skill-filter-btn rounded-xl bg-brand-600 px-3.5 py-2 text-xs font-semibold text-white transition"
+            >
+              Semua (8)
+            </button>
+            <button
+              type="button"
+              data-filter="operasional"
+              class="skill-filter-btn rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-50"
+            >
+              Operasional &amp; Tim
+            </button>
+            <button
+              type="button"
+              data-filter="stok"
+              class="skill-filter-btn rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-50"
+            >
+              Stok &amp; Administrasi
+            </button>
+          </div>
+        </div>
+
+        <div id="skills-grid" class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Skill 1 -->
+          <div data-category="operasional" class="skill-card reveal-item rounded-2xl border border-slate-200/90 bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-brand-300">
+            <h3 class="font-display text-base font-bold text-slate-900">Manajemen Operasional Toko</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Pengaturan ritme kerja harian, penerapan SOP, serta koordinasi kelancaran operasional toko.
+            </p>
+          </div>
+
+          <!-- Skill 2 -->
+          <div data-category="operasional" class="skill-card reveal-item rounded-2xl border border-slate-200/90 bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-brand-300">
+            <h3 class="font-display text-base font-bold text-slate-900">Kepemimpinan dan Manajemen Tim</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Pembagian tugas, penjadwalan shift, briefing tim, dan evaluasi kinerja karyawan.
+            </p>
+          </div>
+
+          <!-- Skill 3 -->
+          <div data-category="operasional" class="skill-card reveal-item rounded-2xl border border-slate-200/90 bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-brand-300">
+            <h3 class="font-display text-base font-bold text-slate-900">Monitoring Penjualan dan KPI</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Pemantauan capaian target penjualan harian/bulanan serta indikator kinerja utama toko.
+            </p>
+          </div>
+
+          <!-- Skill 4 -->
+          <div data-category="stok" class="skill-card reveal-item rounded-2xl border border-slate-200/90 bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-accent-500/60">
+            <h3 class="font-display text-base font-bold text-slate-900">Pengendalian Persediaan dan Stok</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Proses receiving, stock opname, FIFO/FEFO, serta evaluasi selisih stok dan shrinkage.
+            </p>
+          </div>
+
+          <!-- Skill 5 -->
+          <div data-category="stok" class="skill-card reveal-item rounded-2xl border border-slate-200/90 bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-accent-500/60">
+            <h3 class="font-display text-base font-bold text-slate-900">Merchandising dan Penataan Produk</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Penataan display sesuai planogram, ketersediaan rak, dan kerapian area jual.
+            </p>
+          </div>
+
+          <!-- Skill 6 -->
+          <div data-category="stok" class="skill-card reveal-item rounded-2xl border border-slate-200/90 bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-accent-500/60">
+            <h3 class="font-display text-base font-bold text-slate-900">Pengelolaan Kasir dan Administrasi</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Pengawasan transaksi kasir, ketertiban administrasi toko, dan kepatuhan prosedur.
+            </p>
+          </div>
+
+          <!-- Skill 7 -->
+          <div data-category="stok" class="skill-card reveal-item rounded-2xl border border-slate-200/90 bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-accent-500/60">
+            <h3 class="font-display text-base font-bold text-slate-900">Microsoft Excel</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Pengolahan data operasional, rekapitulasi laporan, dan pencatatan stok/evaluasi.
+            </p>
+          </div>
+
+          <!-- Skill 8 -->
+          <div data-category="operasional" class="skill-card reveal-item rounded-2xl border border-slate-200/90 bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-brand-300">
+            <h3 class="font-display text-base font-bold text-slate-900">Pelayanan Pelanggan</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Menjaga standar keramahan, kecepatan layanan, dan kenyamanan lingkungan toko.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="border-t border-slate-200/80 bg-white py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal-item rounded-3xl bg-slate-900 p-7 text-white shadow-xl print:border print:border-slate-300 print:bg-white print:text-slate-900 print:shadow-none sm:p-10 lg:p-12">
+          <div class="grid gap-10 lg:grid-cols-12 lg:items-center">
+            <!-- Contact Details -->
+            <div class="lg:col-span-6">
+              <span class="inline-flex items-center rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-teal-300 print:bg-teal-50 print:text-teal-700">
+                Terbuka untuk Peluang Karier Ritel &amp; Operasional
+              </span>
+              <h2 class="mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-3xl">
+                Mari Terhubung dengan Aji Pangestu
+              </h2>
+              <p class="mt-3 text-sm leading-relaxed text-slate-300 print:text-slate-600 sm:text-base">
+                Silakan hubungi langsung melalui nomor telepon/WhatsApp, email, atau kirimkan pesan singkat untuk kebutuhan rekrutmen, koordinasi, maupun wawancara.
+              </p>
+
+              <div class="mt-6 space-y-3 text-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-white/5 p-4 print:border print:border-slate-200 print:bg-slate-50">
+                  <div>
+                    <span class="block text-xs text-slate-400 print:text-slate-500">Telepon / WhatsApp</span>
+                    <a href="tel:085178327476" class="font-semibold text-white hover:text-teal-300 print:text-slate-900">
+                      0851-7832-7476
+                    </a>
+                  </div>
+                  <div class="no-print flex items-center gap-2">
+                    <a
+                      href="https://wa.me/6285178327476"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="rounded-xl bg-emerald-600 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-500"
+                    >
+                      Chat WA
+                    </a>
+                    <button
+                      type="button"
+                      onclick="copyContactInfo('0851-7832-7476', 'Nomor telepon disalin: 0851-7832-7476')"
+                      class="rounded-xl bg-white/10 px-3 py-1.5 text-xs font-semibold text-slate-200 transition hover:bg-white/20"
+                    >
+                      Salin
+                    </button>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-white/5 p-4 print:border print:border-slate-200 print:bg-slate-50">
+                  <div>
+                    <span class="block text-xs text-slate-400 print:text-slate-500">Email</span>
+                    <a href="mailto:Ajp.pangestu2026@gmail.com" class="font-semibold text-white hover:text-teal-300 print:text-slate-900">
+                      Ajp.pangestu2026@gmail.com
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    onclick="copyContactInfo('Ajp.pangestu2026@gmail.com', 'Email disalin: Ajp.pangestu2026@gmail.com')"
+                    class="no-print rounded-xl bg-white/10 px-3 py-1.5 text-xs font-semibold text-slate-200 transition hover:bg-white/20"
+                  >
+                    Salin
+                  </button>
+                </div>
+
+                <div class="rounded-2xl bg-white/5 p-4 print:border print:border-slate-200 print:bg-slate-50">
+                  <span class="block text-xs text-slate-400 print:text-slate-500">Domisili</span>
+                  <span class="font-semibold text-white print:text-slate-900">Bogor, Jawa Barat</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Inquiry Form -->
+            <div class="no-print lg:col-span-6">
+              <form id="contact-form" class="space-y-4 rounded-2xl bg-white p-6 text-slate-800 shadow-lg">
+                <h3 class="font-display text-lg font-bold text-slate-900">Kirim Pesan Cepat</h3>
+
+                <div>
+                  <label for="sender-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">
+                    Nama Anda / Perusahaan
+                  </label>
+                  <input
+                    id="sender-name"
+                    name="sender-name"
+                    type="text"
+                    required
+                    placeholder="Contoh: Budi Santoso — HRD Retail"
+                    class="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20"
+                  />
+                </div>
+
+                <div>
+                  <label for="sender-contact" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">
+                    Email atau Nomor Kontak
+                  </label>
+                  <input
+                    id="sender-contact"
+                    name="sender-contact"
+                    type="text"
+                    required
+                    placeholder="nama@perusahaan.com atau 0812..."
+                    class="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20"
+                  />
+                </div>
+
+                <div>
+                  <label for="sender-message" class="block text-xs font-semibold uppercase tracking-wider text-slate-600">
+                    Pesan
+                  </label>
+                  <textarea
+                    id="sender-message"
+                    name="sender-message"
+                    rows="3"
+                    required
+                    placeholder="Tuliskan informasi posisi atau jadwal diskusi..."
+                    class="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20"
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full rounded-xl bg-brand-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700"
+                >
+                  Kirim &amp; Salin Ringkasan Pesan
+                </button>
+
+                <div id="form-feedback" class="hidden rounded-xl bg-emerald-50 p-3 text-xs font-medium text-emerald-800">
+                  <p id="form-feedback-text"></p>
+                  <a
+                    id="form-wa-link"
+                    href="https://wa.me/6285178327476"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mt-2.5 inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-700"
+                  >
+                    Kirim Langsung via WhatsApp &rarr;
+                  </a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-slate-50 py-8">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 text-center text-xs text-slate-500 sm:flex-row sm:px-6 sm:text-left lg:px-8">
+      <p>&copy; <span id="current-year">2026</span> Aji Pangestu. Seluruh informasi disusun berdasarkan CV resmi.</p>
+      <div class="flex items-center gap-4">
+        <a href="#profil" class="hover:text-slate-800">Profil</a>
+        <a href="#pengalaman" class="hover:text-slate-800">Pengalaman</a>
+        <a href="#pencapaian" class="hover:text-slate-800">Pencapaian</a>
+        <a href="#kontak" class="hover:text-slate-800">Kontak</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Set dynamic year safely
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Mobile menu toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () {
+          const isExpanded = mobileBtn.getAttribute('aria-expanded') === 'true';
+          mobileBtn.setAttribute('aria-expanded', String(!isExpanded));
+          mobileMenu.classList.toggle('hidden');
+          if (iconOpen) iconOpen.classList.toggle('hidden');
+          if (iconClose) iconClose.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            if (iconOpen) iconOpen.classList.remove('hidden');
+            if (iconClose) iconClose.classList.add('hidden');
+          });
+        });
+      }
+
+      // Scroll reveal animation with IntersectionObserver
+      const revealEls = document.querySelectorAll('.reveal-item');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+        );
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      // Skill category filter
+      const filterBtns = document.querySelectorAll('.skill-filter-btn');
+      const skillCards = document.querySelectorAll('.skill-card');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const selected = btn.getAttribute('data-filter');
+
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-brand-600', 'text-white');
+            b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          });
+
+          btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          btn.classList.add('bg-brand-600', 'text-white');
+
+          skillCards.forEach(function (card) {
+            const cat = card.getAttribute('data-category');
+            if (selected === 'all' || cat === selected) {
+              card.classList.remove('hidden');
+              card.classList.add('is-visible');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Toast helper
+      let toastTimeout = null;
+      window.showToast = function (msg) {
+        const toast = document.getElementById('toast-banner');
+        const toastMsg = document.getElementById('toast-message');
+        if (!toast || !toastMsg) return;
+
+        toastMsg.textContent = msg;
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(function () {
+          toast.classList.add('hidden');
+          toast.classList.remove('flex');
+        }, 3200);
+      };
+
+      // Copy text helper using Clipboard API with execCommand fallback
+      window.copyContactInfo = async function (text, feedbackText) {
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'absolute';
+            tempInput.style.left = '-9999px';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+          }
+          window.showToast(feedbackText || 'Tersalin ke papan klip!');
+        } catch (err) {
+          window.showToast('Salin manual: ' + text);
+        }
+      };
+
+      // Contact form handler
+      const contactForm = document.getElementById('contact-form');
+      const feedbackBox = document.getElementById('form-feedback');
+      const feedbackTextEl = document.getElementById('form-feedback-text');
+      const feedbackWaLink = document.getElementById('form-wa-link');
+
+      if (contactForm && feedbackBox && feedbackTextEl) {
+        contactForm.addEventListener('submit', async function (e) {
+          e.preventDefault();
+          try {
+            const nameVal = document.getElementById('sender-name').value.trim();
+            const contactVal = document.getElementById('sender-contact').value.trim();
+            const msgVal = document.getElementById('sender-message').value.trim();
+
+            const summary =
+              'Halo Aji Pangestu,\n' +
+              'Saya ' + nameVal + ' (' + contactVal + ').\n\n' +
+              msgVal;
+
+            await window.copyContactInfo(summary, 'Pesan disiapkan & disalin ke papan klip!');
+
+            feedbackTextEl.textContent =
+              'Pesan telah disusun dan disalin ke papan klip. Anda dapat langsung mengirimkannya via WhatsApp atau ke email Ajp.pangestu2026@gmail.com.';
+
+            if (feedbackWaLink) {
+              feedbackWaLink.href = 'https://wa.me/6285178327476?text=' + encodeURIComponent(summary);
+              feedbackWaLink.classList.remove('hidden');
+            }
+
+            feedbackBox.classList.remove('hidden');
+            contactForm.reset();
+          } catch (error) {
+            feedbackTextEl.textContent =
+              'Silakan hubungi langsung ke Ajp.pangestu2026@gmail.com atau WhatsApp 0851-7832-7476.';
+            feedbackBox.classList.remove('hidden');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
